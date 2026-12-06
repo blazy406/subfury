@@ -38,10 +38,3 @@ pip install -r requirements.txt
 # Run The Tool
 ```bash
 python subreveal.py
-
-
-
-# 
-
-
-
