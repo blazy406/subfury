@@ -2,5 +2,6 @@ SubReveal , a hybrid subdomain enumeration tool for bug bounty and pen-testing..
 
 
 
-<img width="922" height="863" alt="peak" src="https://github.com/user-attachments/assets/692de446-9c44-49be-b0c5-1b41c48c5706" />
+<img width="476" height="592" alt="3" src="https://github.com/user-attachments/assets/29baa134-cf5a-40af-96b8-594b33e2f5e8" />
+
 
