@@ -8,12 +8,38 @@ SubReveal , a hybrid subdomain enumeration tool for bug bounty and pen-testing..
 
 # Installation :
 
-<img width="609" height="321" alt="1" src="https://github.com/user-attachments/assets/b6af5152-0135-4462-a46b-6a349d8e6ad9" />
+<img width="1176" height="578" alt="2" src="https://github.com/user-attachments/assets/3e5176b6-a1df-4767-ae55-d0e2e2d0c547" />
 
-# Clone The Repository :
+
+# Install Python
 
  ```bash
-git clone https://github.com/blazy406/subreveal.git
+sudo apt install python3 python3-pip -y
+
+# if external environment conflicts then :
+
+sudo rm -f /usr/lib/python3.*/EXTERNALLY-MANAGED
+```
+# Clone The Repository
+
+```bash
+
+$ git clone https://github.com/blazy406/subreveal.git
+$ cd subreveal
+$ ls
+$ LICENSE  README.md  requirements.txt  subreveal.py
+```
+# Install Dependencies
+
+```bash
+pip install -r requirements.txt
+
+```
+# Run The Tool
+```bash
+python subreveal.py
+
+
 
 # 
 
