@@ -15,18 +15,15 @@ SubFury , a hybrid subdomain enumeration tool for bug bounty and pen-testing... 
  ```bash
 sudo apt install python3 python3-pip -y
 
-# if external environment conflicts then :
-
-sudo rm -f /usr/lib/python3.*/EXTERNALLY-MANAGED
 ```
 # Clone The Repository
 
 ```bash
 
-$ git clone https://github.com/blazy406/subreveal.git
-$ cd subreveal
+$ https://github.com/blazy406/subfury.git
+$ cd subrfury
 $ ls
-$ LICENSE  README.md  requirements.txt  subreveal.py
+$ LICENSE  README.md  requirements.txt  subfury.py
 ```
 # Install Dependencies
 
@@ -36,4 +33,4 @@ pip install -r requirements.txt
 ```
 # Run The Tool
 ```bash
-python subreveal.py
+python subfury.py
