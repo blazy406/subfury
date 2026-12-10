@@ -7,7 +7,7 @@ SubFury , a hybrid subdomain enumeration tool for bug bounty and pen-testing... 
 
 
 # Installation :
-
+<img width="1176" height="547" alt="Capture" src="https://github.com/user-attachments/assets/4b0fb88a-4c36-4763-8d62-2a66c4bc3a32" />
 
 
 # Install Python
