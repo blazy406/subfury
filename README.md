@@ -21,7 +21,7 @@ sudo apt install python3 python3-pip -y
 ```bash
 
 $ git clone https://github.com/blazy406/subfury.git
-$ cd subrfury
+$ cd subfury
 $ ls
 $ LICENSE  README.md  requirements.txt  subfury.py
 ```
